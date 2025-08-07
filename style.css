@@ -1,0 +1,137 @@
+/* General Styles */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #CCD8E6; /* Light background */
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    background-color: #417DBE;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 20px auto;
+    width: 80%;
+}
+
+.logo {
+    width: 60px;
+    height: auto;
+    margin-right: 15px;
+}
+
+.header h1 {
+    color: white;
+    margin: 0;
+    font-size: 28px;
+}
+
+/* Main Container */
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Section Headers (Add Student, Search Student) */
+h2 {
+    color: #4C81C1;
+    font-size: 22px;
+    border-bottom: 3px solid #ED8502;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Form */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    margin: auto;
+}
+
+input[type="text"], input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border: 2px solid #4C81C1;
+    border-radius: 5px;
+    font-size: 16px;
+    background-color: #FFFFFF;
+}
+
+/* Buttons */
+button {
+    background-color: #ED8502;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 50%;
+    margin: auto;
+}
+
+button:hover {
+    background-color: #417DBE;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4C81C1;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .form-group {
+        width: 90%;
+    }
+    button {
+        width: 100%;
+    }
+}
+
+
+
+h1 {
+    margin: 0;
+    flex-grow: 1;
+}
+
+.logo {
+    width: 900px; /* Adjust size */
+    height: auto;
+    margin-left: 20px;
+}
+
+.logo {
+    width: 80px; /* Adjust size */
+    height: auto;
+    position: absolute;
+   right: 1400px; /* Moves it to the right */
+    top: 10px; /* Moves it down slightly */
+}
+
+
